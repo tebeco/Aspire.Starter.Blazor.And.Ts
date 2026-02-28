@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Aspire.Starter.Blazor.ApiService/Aspire.Starter.Blazor.ApiService.csproj" />
+  <Project Path="Aspire.Starter.Blazor.AppHost/Aspire.Starter.Blazor.AppHost.csproj" />
+  <Project Path="Aspire.Starter.Blazor.ServiceDefaults/Aspire.Starter.Blazor.ServiceDefaults.csproj" />
+  <Project Path="Aspire.Starter.Blazor.Tests/Aspire.Starter.Blazor.Tests.csproj" />
+  <Project Path="Aspire.Starter.Blazor.Web/Aspire.Starter.Blazor.Web.csproj" />
+  <Project Path="frontend/frontend.esproj" />
+</Solution>
